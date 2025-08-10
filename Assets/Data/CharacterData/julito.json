@@ -1,0 +1,39 @@
+{
+  "id": "julito_v0",
+  "name": "Julito",
+  "age": 32,
+  "height_m": 1.69,
+  "base_weight_kg": 64.0,
+  "muscle_mass_kg": 8.0,
+  "appearance": {
+    "gender": "male",
+    "skin_tone": "#C68642",
+    "hair_style": "short_black",
+    "muscle_slider": 20
+  },
+  "stats": {
+    "strength": 42,
+    "power": 38,
+    "endurance": 35,
+    "agility": 36,
+    "technique": 30,
+    "recovery_rate": 28,
+    "social_chem": 30,
+    "tech_iq": 18,
+    "focus": 25
+  },
+  "status": {
+    "xp": 0,
+    "level": 1,
+    "energy": 100.0,
+    "fatigue": 10.0,
+    "money": 500
+  },
+  "injuries": [
+    {
+      "type": "rotator_cuff_left",
+      "severity": 1,
+      "days_remaining": 0
+    }
+  ]
+}
